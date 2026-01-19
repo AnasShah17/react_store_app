@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom"
 import { Container } from "react-bootstrap"
+import { Analytics } from "@vercel/analytics/react"
 import { Home } from './pages/Home'
 import { Store } from './pages/Store'
 import { About } from './pages/About'
@@ -19,7 +20,7 @@ function App() {
       <Route path="/about" element={<About />} />
     </Routes>
   </Container>
-
+  <Analytics />
   </ShoppingCartProvider >
   )
 }
