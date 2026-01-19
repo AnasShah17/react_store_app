@@ -1,4 +1,4 @@
-import { ReactNode, useContext, createContext, useState } from "react";
+import { type ReactNode, useContext, createContext, useState } from "react";
 import { ShoppingCart } from "../components/ShoppingCart"
 
 type ShoppingCartProviderProps = {
